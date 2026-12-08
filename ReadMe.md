@@ -1,14 +1,23 @@
-# About Me:
-Senior Full-Stack Engineer (AI/ML) with 10+ years of experience designing and building scalable end-to-end systems, from backend services and APIs to fast, maintainable frontends. Based in Stuttgart, Germany.
- 
-My recent focus is production AI: agentic systems, RAG pipelines with hybrid search and reranking, and the evaluation, tracing and guardrail layers that make LLM features reliable enough to ship.
- 
-- Architected a multi-tenant AI agent platform (Python, FastAPI, LangGraph) on GCP Vertex AI, serving 3,500 hospitality customers
-- Built a B2B delivery platform from scratch that scaled to 5M+ monthly transactions
-- Led a frontend redesign that cut Largest Contentful Paint from 28s to 7s
- 
-Currently open to new opportunities in senior full-stack or AI engineering, and always happy to talk about interesting projects and ideas.
- 
+# Hi, I'm Mahesh 👋
+
+Senior full-stack engineer (AI/ML) based in Stuttgart, Germany. I've spent 10+ years building products end to end, from Python and Node.js backends to React and Next.js frontends.
+
+Since 2024 I've been working on AI in production: agentic systems, RAG pipelines with hybrid search and reranking, and the evaluation, tracing and guardrails that make LLM features reliable enough to ship.
+
+### Things I've built
+- A multi-tenant AI agent platform (Python, FastAPI, LangGraph, Vertex AI) for 3,500 hotel customers, handling 15,000+ guest requests a month
+- The evaluation and tracing setup behind it, which helped cut latency and cost by 30%
+- A B2B delivery platform, built from scratch, that grew to 5M+ transactions a month
+- A frontend redesign that brought page load time (LCP) down from 28s to 7s
+
+### Tech I use most
+- **Backend:** Python, FastAPI, Node.js, .Net, PostgreSQL, MongoDB, Redis, GCP, Docker, Kubernetes
+- **Frontend:** React, Next.js, TypeScript, Tailwind
+- **AI:** LangGraph, LangChain, RAG, MCP, Vertex AI, OpenAI, Claude, LangSmith, Langfuse, DeepEval, LLM-as-a-Judge, RAG Evaluation, OpenTelemetry, Guardrails, PII Protection, Prompt Injection Detection, Hallucination Mitigation
+
+### Architecture & Delivery: 
+- Clean Architecture, Microservices, Design Patterns, SOLID, Architecture Reviews, Mentoring, Agile, Scrum, Jira, Git, GitHub, GitLab, Confluence
+
  
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pmaheshp) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maheshpeechamkoli) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maheshpeechamkoli@gmail.com) 
